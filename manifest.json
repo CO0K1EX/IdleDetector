@@ -1,0 +1,20 @@
+{
+    "name": "Idle Detector",
+    "description": "Detects user inactivity and shows notifications",
+    "version": "1.0",
+    "manifest_version": 3,
+    "icons": {
+        "16": "assets/icons/16.png",
+        "32": "assets/icons/32.png",
+        "48": "assets/icons/48.png",
+        "100": "assets/icons/100.png"
+    },
+    "permissions": ["idle", "storage", "notifications", "alarms"],
+    "background": {
+        "service_worker": "js/background.js"
+    },
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "options_page": "options.html"
+}
